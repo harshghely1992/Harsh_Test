@@ -407,7 +407,7 @@
 
         .session-options {
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: repeat(3, 1fr);
             gap: 16px;
         }
 
@@ -934,6 +934,16 @@
                         <div class="session-card-date">Friday, May 22nd</div>
                         <div class="session-card-time">11:00am ET</div>
                     </div>
+                    <div class="session-card" data-session="may29" onclick="selectSession('may29')">
+                        <div class="session-card-check">
+                            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="2,7 5.5,10.5 12,4"/>
+                            </svg>
+                        </div>
+                        <div class="session-card-topic">Feedback</div>
+                        <div class="session-card-date">Friday, May 29th</div>
+                        <div class="session-card-time">11:00am ET</div>
+                    </div>
                 </div>
                 <input type="hidden" id="sessionInput" name="session" value="may15">
             </div>
@@ -1067,6 +1077,15 @@
                 calendarEnd: '20260522T153000Z',
                 description: '• Leading conversations through uncertainty\n• How to address resistance and build buy-in\n• Practice: Navigating real change scenarios',
                 formId: 'f1f43a68-d040-4964-99ed-9d3190a05379'
+            },
+            may29: {
+                date: 'Friday, May 29th',
+                time: '11:00am ET',
+                topic: 'Feedback',
+                calendarStart: '20260529T150000Z',
+                calendarEnd: '20260529T153000Z',
+                description: '• How to give feedback that actually changes behavior\n• The feedback conversation model\n• Practice: Real scenarios from your workplace',
+                formId: '4ede3fce-b5a6-4930-9955-9f28f781a1ca'
             },
         };
 
